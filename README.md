@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=tic-tac-toe-js">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # Tic Tac Toe
+
+[![CI](https://github.com/hexlet-components/tic-tac-toe-js/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/tic-tac-toe-js/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/tic-tac-toe-js/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/tic-tac-toe-js/actions/workflows/check.yml)
+
+</div>
+
+Команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=tic-tac-toe-js) поддерживает учебный форк проекта [robhitt/tic-tac-toe-js](https://github.com/robhitt/tic-tac-toe-js).
 
 ## Зачем это нужно
 
